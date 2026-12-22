@@ -1,0 +1,38 @@
+{
+    "project": "THE HADAL FRONTIER",
+    "archive": "RA3",
+    "created_utc": "2026-12-21T13:52:31.789699+00:00",
+    "total_files": 5,
+    "model_files": [],
+    "scientific_data_files": [],
+    "figures": [
+        "/content/PHASE_VII_HADAL_AI/HADAL_AI_RESEARCH_DASHBOARD.png"
+    ],
+    "files": [
+        {
+            "name": "THE_HADAL_FRONTIER_RA3/PHASE_VII_HADAL_AI/HADAL_AI_DISCOVERY_LEADERBOARD.csv",
+            "size_bytes": 2455,
+            "sha256": "b62c2b3d0dd86198d3de68db3624269b68a8ea1c856ace85eeef3cd27264ce8a"
+        },
+        {
+            "name": "THE_HADAL_FRONTIER_RA3/PHASE_VII_HADAL_AI/HADAL_AI_RESEARCH_DASHBOARD.png",
+            "size_bytes": 370974,
+            "sha256": "bce79a4df65ca05ec82b84143e5af924519e781f9573e4de519043022c9f4f90"
+        },
+        {
+            "name": "THE_HADAL_FRONTIER_RA3/PHASE_VII_HADAL_AI/RESEARCH_METHODOLOGY.txt",
+            "size_bytes": 378,
+            "sha256": "30d65a09112a731cb4fcd19b0bf4d63d2c5af77ba4d12dfefdf5bc7486e1234c"
+        },
+        {
+            "name": "THE_HADAL_FRONTIER_RA3/PHASE_VII_HADAL_AI/SIMULATED_RANKINGS.csv",
+            "size_bytes": 10050,
+            "sha256": "03f18785b239d6d9c963952c08be2fe98e457fff3ba058876fa70290d7085664"
+        },
+        {
+            "name": "THE_HADAL_FRONTIER_RA3/PHASE_VII_HADAL_AI/WEIGHT_SENSITIVITY_EXPERIMENTS.csv",
+            "size_bytes": 98773,
+            "sha256": "214efda73ecc45127556583a55b5ad3569fbf47d3984ac2483338f27f0aa92ef"
+        }
+    ]
+}
